@@ -1,0 +1,6 @@
+{
+  "name": "Edital Verticalizado TJCE",
+  "description": "Acompanhamento de estudos para o concurso do TJCE - Técnico Judiciário (Área Judiciária)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
